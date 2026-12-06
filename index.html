@@ -85,7 +85,7 @@
     .hero .lede strong{color:#fff;font-weight:500}
     .hero .stamp{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#8fb0c9;padding-bottom:26px}
     .hero .stamp span::before{content:"—";margin-right:8px;color:#5c7f9b}
-    .ridge{display:block;width:100%;height:auto;margin-top:-2px;position:relative;z-index:2}
+    .ridge{display:block;width:100%;height:auto;margin:-2px 0 -1px;position:relative;z-index:2}
 
     /* ---------- layout ---------- */
     .wrap{max-width:720px;margin:0 auto;padding:0 22px}
@@ -132,6 +132,8 @@
     table.t th{text-align:left;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700;padding:0 10px 8px 0;border-bottom:1px solid var(--line)}
     table.t td{padding:11px 10px 11px 0;border-bottom:1px solid var(--line-soft);vertical-align:top;line-height:1.6}
     table.t td:last-child,table.t th:last-child{padding-right:0}
+    table.t th:first-child,table.t td:first-child{width:19%}
+    html[data-lv="ko"] table.t th:first-child,html[data-lv="ko"] table.t td:first-child{width:22%}
     table.t .em{font-weight:600;color:var(--ink)}
     .t-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
     .t-scroll table.t{min-width:460px}
